@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "syryn"
-version = "0.1.14"
+version = "0.1.15"
 description = "Bluetooth identity beacon for headless Linux devices — the device's IP is its Bluetooth name (P:<ip>, no app needed); hostname, mDNS and network interfaces over RFCOMM on request."
 requires-python = ">=3.10"
 license = "MIT"
